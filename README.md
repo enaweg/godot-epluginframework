@@ -4,18 +4,19 @@ Line coverage of `src/eplugin-framework/addons/ePlugin` on `main`, recorded by t
 
 ![Line coverage](badge.svg)
 
-**91.09%** (12960 of 14228 lines) at [e666924](https://github.com/enaweg/godot-epluginframework/commit/e666924c734bcc6a4675167662478271e0283d60), 2027-01-01.
+**91.09%** (12960 of 14228 lines) at [87308bb](https://github.com/enaweg/godot-epluginframework/commit/87308bb083294786df3f1cdf55567c6ae198a437), 2027-01-01.
 
 ```mermaid
 xychart-beta
     title "Line coverage on main (last 30 pushes)"
-    x-axis ["470e378", "46e62bd", "416075b", "a35cca1", "0e1982b", "a795c63", "5ab42f2", "30e45c5", "2556613", "e3e0a63", "d4e83ea", "73feef2", "9f73b6a", "675604b", "189defa", "a57def1", "2dd5dc8", "5bf0e36", "4a6d557", "a0f933d", "4da2566", "eb9fbaa", "c40f3b4", "22fb508", "7cc5c70", "aaccb13", "245f1c4", "bb84d06", "8c4a1cf", "e666924"]
+    x-axis ["46e62bd", "416075b", "a35cca1", "0e1982b", "a795c63", "5ab42f2", "30e45c5", "2556613", "e3e0a63", "d4e83ea", "73feef2", "9f73b6a", "675604b", "189defa", "a57def1", "2dd5dc8", "5bf0e36", "4a6d557", "a0f933d", "4da2566", "eb9fbaa", "c40f3b4", "22fb508", "7cc5c70", "aaccb13", "245f1c4", "bb84d06", "8c4a1cf", "e666924", "87308bb"]
     y-axis "Line coverage (%)" 88 --> 94
-    line [90.67, 90.67, 90.67, 90.67, 90.79, 90.82, 90.82, 90.78, 90.76, 90.87, 90.89, 91.09, 91.10, 91.10, 91.10, 91.10, 91.10, 91.10, 91.10, 91.10, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09]
+    line [90.67, 90.67, 90.67, 90.79, 90.82, 90.82, 90.78, 90.76, 90.87, 90.89, 91.09, 91.10, 91.10, 91.10, 91.10, 91.10, 91.10, 91.10, 91.10, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09, 91.09]
 ```
 
 | Date | Commit | Line coverage | Change |
 |:--|:--|--:|--:|
+| 2027-01-01 | [87308bb](https://github.com/enaweg/godot-epluginframework/commit/87308bb083294786df3f1cdf55567c6ae198a437) | 91.09% | +0.00 pp |
 | 2027-01-01 | [e666924](https://github.com/enaweg/godot-epluginframework/commit/e666924c734bcc6a4675167662478271e0283d60) | 91.09% | +0.00 pp |
 | 2026-12-07 | [8c4a1cf](https://github.com/enaweg/godot-epluginframework/commit/8c4a1cf83ea9b4c298c04880a43597d74efb06b6) | 91.09% | +0.00 pp |
 | 2026-12-04 | [bb84d06](https://github.com/enaweg/godot-epluginframework/commit/bb84d06540267edb3cede86ece9866bf0c041c54) | 91.09% | +0.00 pp |
@@ -45,11 +46,10 @@ xychart-beta
 | 2026-11-05 | [a35cca1](https://github.com/enaweg/godot-epluginframework/commit/a35cca15f866ff195b15f17b8c9ef6f5e518a526) | 90.67% | +0.00 pp |
 | 2026-11-05 | [416075b](https://github.com/enaweg/godot-epluginframework/commit/416075b4705fe3066db5a84c32a8b8f2c1173be2) | 90.67% | +0.00 pp |
 | 2026-11-04 | [46e62bd](https://github.com/enaweg/godot-epluginframework/commit/46e62bd67ed0dfb13a25deaf0a46e724643c2176) | 90.67% | +0.00 pp |
-| 2026-11-04 | [470e378](https://github.com/enaweg/godot-epluginframework/commit/470e37885c0771effab54813d8b59c4fbb4b76fa) | 90.67% | +0.00 pp |
 
 All measurements: [history.csv](history.csv).
 
-<details><summary>Files at e666924 (163)</summary>
+<details><summary>Files at 87308bb (163)</summary>
 
 | File | Line coverage | Covered lines |
 |:--|--:|--:|
